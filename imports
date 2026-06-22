@@ -1,0 +1,50 @@
+empire-imports/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── roupas.html
+├── tenis.html
+├── perfumes.html
+├── acessorios.html
+├── carrinho.html
+├── checkout.html
+├── contato.html
+├── login.html
+├── cadastro.html
+├── favoritos.html
+│
+├── produtos.js
+├── carrinho.js
+├── checkout.js
+├── login.js
+│
+├── imagens/
+│   ├── logo.png
+│   ├── banner-home.jpg
+│   ├── nike-tech.jpg
+│   ├── air-force-1.jpg
+│   ├── jordan-4.jpg
+│   ├── samba.jpg
+│   ├── sauvage.jpg
+│   ├── jpg-le-male.jpg
+│   └── ...
+│
+├── css/
+│   ├── roupas.css
+│   ├── tenis.css
+│   ├── perfumes.css
+│   ├── acessorios.css
+│   ├── carrinho.css
+│   └── checkout.css
+│
+├── js/
+│   ├── roupas.js
+│   ├── tenis.js
+│   ├── perfumes.js
+│   ├── acessorios.js
+│   ├── favoritos.js
+│   └── pesquisa.js
+│
+└── README.md
